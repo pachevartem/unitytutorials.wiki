@@ -62,8 +62,10 @@
 > ~~~
 
 <br>
+
 >**Листинг** StateTwo.cs
 >__________________
+>
 > ~~~
 >     public class StateTwo: AbstartcState
 >     {
